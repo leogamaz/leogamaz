@@ -1,8 +1,8 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6E40C9,100:00B4D8&height=180&section=header&text=Leonardo%20Gama&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Backend%20Developer%20%E2%80%A2%20.NET%20%7C%20APIs%20%7C%20Software%20Architecture&descAlignY=57&descSize=16" alt="Leonardo Gama — Backend Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6E40C9,100:00B4D8&height=180&section=header&text=Leonardo%20Gama&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20.NET%20%7C%20APIs%20%7C%20Software%20Architecture&descAlignY=57&descSize=16" alt="Leonardo Gama — Full-Stack Developer" />
 
   <p>
-    Desenvolvedor focado em transformar regras de negócio em APIs claras,<br />
+    Desenvolvedor full stack focado em transformar regras de negócio em aplicações claras,<br />
     serviços confiáveis e produtos que resolvem problemas reais.
   </p>
 
@@ -13,15 +13,17 @@
 
 ## Sobre mim
 
-- Desenvolvo backends e APIs com **C#, .NET e ASP.NET Core**.
+- Desenvolvo aplicações full stack e APIs com **C#, .NET, ASP.NET Core e TypeScript**.
 - Gosto de **arquitetura de software, tratamento de erros, testes e observabilidade**.
 - Trabalho com **PostgreSQL, Entity Framework Core, Docker e integração de serviços**.
-- Também construo experiências com **TypeScript, Angular, Astro, Tauri e Rust**.
+- Também trabalho com **Angular, Astro, Tauri, Rust, Python e dbt**.
 
 ## Tecnologias
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,postgres,docker,git,github,ts,angular,astro,rust&perline=10" alt=".NET, C#, PostgreSQL, Docker, Git, GitHub, TypeScript, Angular, Astro e Rust" />
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,postgres,docker,git,github,ts,angular,astro,rust,python&perline=11" alt=".NET, C#, PostgreSQL, Docker, Git, GitHub, TypeScript, Angular, Astro, Rust e Python" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt" />
 </div>
 
 ## Projetos em destaque
@@ -32,13 +34,6 @@
 | [Search PDFs with Text](https://github.com/leogamaz/search-pdfs-with-text) | Aplicação desktop que pesquisa texto em PDFs, inclusive documentos digitalizados com OCR. | Angular, Tauri, Rust, Tesseract.js |
 | [.NET Error Handling](https://github.com/leogamaz/.NET-ErrorHandling) | Biblioteca de tratamento global de exceções com `ProblemDetails`, códigos de erro e rastreabilidade. | .NET 10, ASP.NET Core, C# |
 | [PopFragg API](https://github.com/leogamaz/popfragg-api) | API organizada em camadas, com autenticação, persistência, logs e testes. | .NET, PostgreSQL, EF Core, Docker, xUnit |
-
-## GitHub em números
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leogamaz&show_icons=true&hide_border=true&theme=transparent&title_color=6E40C9&icon_color=00B4D8&text_color=8B949E&locale=pt-br" alt="Estatísticas do GitHub de Leonardo Gama" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leogamaz&layout=compact&hide_border=true&theme=transparent&title_color=6E40C9&text_color=8B949E&locale=pt-br" alt="Linguagens mais usadas por Leonardo Gama" />
-</div>
 
 <div align="center">
   <br />
