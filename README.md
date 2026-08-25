@@ -1,11 +1,6 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0000ff,50:DC143C,100:000000&height=180&section=header&text=Leonardo%20Gama&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20Angular%20%7C%20.NET%20%7C%20APIs%20%7C%20&descAlignY=57&descSize=16" alt="Leonardo Gama — Full-Stack Developer" />
 
-  <p>
-    Desenvolvedor full stack focado em transformar regras de negócio em aplicações claras,<br />
-    serviços confiáveis e produtos que resolvem problemas reais.
-  </p>
-
   <a href="https://github.com/leogamaz?tab=repositories">
     <img src="https://img.shields.io/badge/Projetos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projetos no GitHub" />
   </a>
